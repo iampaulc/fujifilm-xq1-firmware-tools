@@ -1,0 +1,30 @@
+{
+  "model": "XQ1",
+  "slug": "xq1",
+  "processor": "Unknown",
+  "file": "FPUPDATE.DAT",
+  "version": "1.33",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "c15f1b9cefdae73019af724de509f3a5007a59ec1bba78952d6d6573b7930e41",
+  "streams": [
+    {
+      "file": "stream_00_0x16025c.bin",
+      "offsetHex": "0x16025c",
+      "wordBits": 32,
+      "baseHex": "0x680400",
+      "entryHex": "0x6d4a58",
+      "gzName": "stream_00_0x16025c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x2e025c.bin",
+      "offsetHex": "0x2e025c",
+      "wordBits": 32,
+      "baseHex": "0xc83560",
+      "entryHex": "0xdee048",
+      "gzName": "stream_01_0x2e025c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
